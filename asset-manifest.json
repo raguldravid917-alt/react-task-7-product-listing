@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-task-7-product-listing/static/css/main.5c6b843c.css",
+    "main.js": "/react-task-7-product-listing/static/js/main.3c576e08.js",
+    "index.html": "/react-task-7-product-listing/index.html",
+    "main.5c6b843c.css.map": "/react-task-7-product-listing/static/css/main.5c6b843c.css.map",
+    "main.3c576e08.js.map": "/react-task-7-product-listing/static/js/main.3c576e08.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c6b843c.css",
+    "static/js/main.3c576e08.js"
+  ]
+}
